@@ -131,9 +131,7 @@ python summary_results.py --table      # also print the text table
 
 `python trace_policy.py paced-drift abrupt 0 4 1` runs one synthetic stream (concept changes at batches 22, 33 and 44, 10% label noise, K = 4, D = 1) and saves this trace. Grey lines mark the true drifts, triangles up are the policy's retrain requests, triangles down are the oracle's.
 
-<p align="center">
-  <img src="figures/trace_paced-drift_abrupt_0_K4_D1.png" alt="Batch-by-batch trace of paced drift on one synthetic stream" width="85%">
-</p>
+
 
 `python demo_oracle.py` and `trace_policy.py` give, on that same stream:
 
