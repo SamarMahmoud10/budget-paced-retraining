@@ -95,8 +95,8 @@ Paired differences with confidence intervals:
 Requires Python 3.13 (the version used for the reported results). All dependencies are pinned in `requirements.txt`.
 
 ```bash
-git clone <this-repository-url>
-cd <repository-folder>
+git clone https://github.com/SamarMahmoud10/budget-paced-retraining
+cd budget-paced-retraining
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
