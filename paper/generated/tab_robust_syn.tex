@@ -1,0 +1,15 @@
+\begin{tabular}{lcccc}
+\toprule
+Policy & Main (W=3, boosting) & W=5 & W=10 & Logistic regr. \\
+\midrule
+Never retrain & 2.59 & 2.14 & 1.59 & 2.71 \\
+Random & 2.76 & 2.65 & 2.65 & 2.82 \\
+Periodic & 2.42 (7) & 2.45 (7) & 2.89 (7) & 2.49 (7) \\
+ADWIN & 2.03 (1) & 1.99 (3) & 1.91 (4) & 2.05 (1) \\
+Drift & 2.28 (6) & 2.16 (5) & 1.72 (3) & 2.24 (5) \\
+Paced drift & 2.26 (5) & 2.44 (6) & 2.27 (6) & 2.30 (6) \\
+Perf. & 2.10 (2) & 1.94 (1) & 1.41 (1) & 2.05 (2) \\
+Paced perf. & 2.13 (3) & 1.97 (2) & 1.44 (2) & 2.08 (3) \\
+RCCDA-style & 2.19 (4) & 2.00 (4) & 2.12 (5) & 2.22 (4) \\
+\bottomrule
+\end{tabular}

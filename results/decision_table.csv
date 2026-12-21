@@ -1,0 +1,126 @@
+factor,level,label_delay,best,best_regret,runner_up,margin_pp,clear,n_units,periodic_regret,best_paced,best_paced_regret,paced_minus_periodic,never_regret
+Drift dynamics (synthetic),stationary,0,Periodic ~ RCCDA-style,0.38,RCCDA-style,0.01,no,5,0.38,Paced drift,0.42,0.04,0.52
+Drift dynamics (synthetic),virtual,0,Paced drift ~ Never retrain,0.35,Never retrain,0.02,no,5,0.41,Paced drift,0.35,-0.07,0.37
+Drift dynamics (synthetic),single,0,Drift,0.57,RCCDA-style,0.49,no,5,2.84,Paced drift,2.35,-0.49,9.57
+Drift dynamics (synthetic),abrupt,0,Paced drift ~ Drift,2.89,Drift,0.11,no,5,3.76,Paced drift,2.89,-0.86,4.5
+Drift dynamics (synthetic),concept,0,RCCDA-style,3.26,ADWIN,0.32,no,5,3.9,Paced perf.,3.6,-0.3,4.78
+Drift dynamics (synthetic),frequent,0,Never retrain,1.6,Perf.,0.51,yes,5,3.59,Paced perf.,2.27,-1.32,1.6
+Drift dynamics (synthetic),gradual,0,Paced drift,1.59,Drift,0.5,yes,5,2.11,Paced drift,1.59,-0.52,2.86
+Drift dynamics (synthetic),incremental,0,Paced perf. ~ Perf.,1.15,Perf.,0.01,no,5,1.19,Paced perf.,1.15,-0.04,8.37
+Drift dynamics (synthetic),seasonal,0,ADWIN,1.02,Never retrain,0.3,no,5,4.02,Paced perf.,1.41,-2.61,1.32
+Drift dynamics (synthetic),recurring,0,ADWIN ~ Paced perf.,2.03,Paced perf.,0.21,yes,5,3.94,Paced perf.,2.24,-1.71,2.5
+Real stream,electricity,0,Paced perf. ~ Paced drift,4.96,Paced drift,0.2,no,5,6.63,Paced perf.,4.96,-1.68,15.87
+Real stream,covertype,0,Periodic,5.99,Paced drift,1.47,yes,9,5.99,Paced drift,7.46,1.47,15.14
+Real stream,airlines,0,Paced perf. ~ RCCDA-style,2.87,RCCDA-style,0.04,no,8,3.62,Paced perf.,2.87,-0.76,4.86
+Real stream,weather,0,Never retrain ~ ADWIN,2.02,ADWIN,0.01,no,3,2.31,Paced perf.,2.57,0.26,2.02
+Real stream,rialto,0,Never retrain,9.91,Paced drift,0.72,no,6,15.46,Paced drift,10.63,-4.83,9.91
+Concept vs. no concept drift,"no concept drift (stationary, virtual)",0,Paced drift ~ Periodic,0.38,Periodic,0.01,no,10,0.4,Paced drift,0.38,-0.01,0.44
+Concept vs. no concept drift,concept drift (8 other synthetic types),0,RCCDA-style ~ Drift,2.45,Drift,0.13,no,40,3.17,Paced drift,2.89,-0.28,4.44
+Overall,real (31 segments),0,Paced drift,6.56,RCCDA-style,0.27,no,31,6.96,Paced drift,6.56,-0.4,10.32
+Overall,synthetic (50 streams),0,RCCDA-style ~ Drift,2.04,Drift,0.12,no,50,2.62,Paced drift,2.39,-0.23,3.64
+Budget K (real),K=2,0,Paced drift,5.98,Drift,0.5,no,31,7.02,Paced drift,5.98,-1.04,8.94
+Budget K (real),K=4,0,Paced drift,6.75,Periodic,0.38,no,31,7.12,Paced drift,6.75,-0.38,10.4
+Budget K (real),K=8,0,RCCDA-style,6.36,Paced perf.,0.29,no,31,6.73,Paced perf.,6.65,-0.09,11.63
+Deployment delay D (real),D=0,0,Paced drift ~ RCCDA-style,6.46,RCCDA-style,0.21,no,31,7.11,Paced drift,6.46,-0.65,12.09
+Deployment delay D (real),D=1,0,Paced drift ~ Periodic,6.59,Periodic,0.19,no,31,6.78,Paced drift,6.59,-0.19,10.72
+Deployment delay D (real),D=2,0,Paced perf. ~ Paced drift,6.44,Paced drift,0.05,no,31,7.0,Paced perf.,6.44,-0.57,9.84
+Deployment delay D (real),D=4,0,ADWIN,5.49,Paced perf.,0.8,no,31,6.94,Paced perf.,6.29,-0.65,8.64
+Budget K (synthetic),K=2,0,RCCDA-style ~ Drift,2.02,Drift,0.06,no,50,2.62,Paced perf.,2.23,-0.38,3.13
+Budget K (synthetic),K=4,0,Drift ~ Perf.,2.36,Perf.,0.1,no,50,2.52,Paced drift,2.47,-0.05,3.76
+Budget K (synthetic),K=8,0,RCCDA-style,1.61,Paced drift,0.32,yes,50,2.71,Paced drift,1.93,-0.78,4.03
+Deployment delay D (synthetic),D=0,0,RCCDA-style,1.9,Drift,0.38,yes,50,2.69,Paced drift,2.42,-0.27,4.5
+Deployment delay D (synthetic),D=1,0,RCCDA-style ~ Drift,1.83,Drift,0.1,no,50,2.66,Paced drift,2.2,-0.46,3.9
+Deployment delay D (synthetic),D=2,0,Drift ~ RCCDA-style,1.93,RCCDA-style,0.07,no,50,2.58,Paced drift,2.29,-0.29,3.41
+Deployment delay D (synthetic),D=4,0,Perf. ~ Paced perf.,1.89,Paced perf.,0.08,no,50,2.53,Paced perf.,1.96,-0.57,2.75
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",low (0.6-5.6 pp),0,Drift ~ Never retrain,2.76,Never retrain,0.17,no,11,3.65,Paced perf.,3.77,0.12,2.93
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",medium (5.8-12.6 pp),0,ADWIN,7.19,Paced drift,0.74,no,10,10.12,Paced drift,7.92,-2.2,8.65
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",high (12.8-35.5 pp),0,Periodic,7.44,Paced drift,0.81,no,10,7.44,Paced drift,8.25,0.81,20.13
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",low (0.0-1.6 pp),0,ADWIN ~ Never retrain,0.81,Never retrain,0.02,no,17,1.84,Paced perf.,0.92,-0.92,0.83
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",medium (1.6-4.1 pp),0,ADWIN ~ Perf.,2.43,Perf.,0.05,no,16,3.26,Paced perf.,2.58,-0.68,2.64
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",high (4.3-10.4 pp),0,RCCDA-style,2.0,Drift,0.39,no,17,2.78,Paced drift,2.73,-0.05,7.39
+Drift dynamics (synthetic),stationary,2,Periodic ~ RCCDA-style,0.33,RCCDA-style,0.02,no,5,0.33,Paced drift,0.39,0.07,0.51
+Drift dynamics (synthetic),virtual,2,Never retrain ~ ADWIN,0.36,ADWIN,0.0,no,5,0.38,Paced perf.,0.37,-0.0,0.36
+Drift dynamics (synthetic),single,2,Paced perf. ~ Perf.,0.52,Perf.,0.0,no,5,2.3,Paced perf.,0.52,-1.79,8.84
+Drift dynamics (synthetic),abrupt,2,ADWIN,2.33,Perf.,0.83,yes,5,3.62,Paced perf.,3.28,-0.35,3.34
+Drift dynamics (synthetic),concept,2,ADWIN,2.36,Paced perf.,0.92,yes,5,3.84,Paced perf.,3.27,-0.57,3.38
+Drift dynamics (synthetic),frequent,2,ADWIN,1.1,Never retrain,0.56,yes,5,4.97,Paced drift,2.79,-2.19,1.66
+Drift dynamics (synthetic),gradual,2,Paced drift ~ ADWIN,1.7,ADWIN,0.09,no,5,2.27,Paced drift,1.7,-0.57,1.85
+Drift dynamics (synthetic),incremental,2,RCCDA-style ~ Periodic,1.12,Periodic,0.09,no,5,1.21,Paced perf.,1.36,0.15,7.67
+Drift dynamics (synthetic),seasonal,2,Never retrain,0.98,Drift,0.5,no,5,4.36,Paced drift,1.72,-2.64,0.98
+Drift dynamics (synthetic),recurring,2,ADWIN,0.91,Never retrain,0.29,yes,5,4.08,Paced perf.,3.06,-1.02,1.19
+Real stream,electricity,2,Paced perf. ~ ADWIN,5.38,ADWIN,0.01,no,5,6.32,Paced perf.,5.38,-0.94,15.72
+Real stream,covertype,2,Periodic,6.75,Paced drift,0.66,no,9,6.75,Paced drift,7.41,0.66,12.63
+Real stream,airlines,2,ADWIN,2.88,Periodic,0.52,no,8,3.4,Paced perf.,4.02,0.62,4.42
+Real stream,weather,2,Never retrain ~ ADWIN,1.76,ADWIN,0.0,no,3,2.45,Paced drift,2.31,-0.14,1.76
+Real stream,rialto,2,Never retrain,8.5,Drift,0.99,no,6,15.4,Paced drift,10.31,-5.09,8.5
+Concept vs. no concept drift,"no concept drift (stationary, virtual)",2,Periodic ~ RCCDA-style,0.35,RCCDA-style,0.02,no,10,0.35,Paced drift,0.39,0.04,0.43
+Concept vs. no concept drift,concept drift (8 other synthetic types),2,Drift ~ Paced perf.,2.4,Paced perf.,0.11,no,40,3.33,Paced perf.,2.51,-0.82,3.61
+Overall,real (31 segments),2,Drift ~ Paced drift,6.65,Paced drift,0.16,no,31,7.07,Paced drift,6.81,-0.27,9.16
+Overall,synthetic (50 streams),2,Drift ~ Paced perf.,2.01,Paced perf.,0.08,no,50,2.74,Paced perf.,2.09,-0.64,2.98
+Budget K (real),K=2,2,Periodic ~ Drift,6.29,Drift,0.05,no,31,6.29,Paced drift,6.5,0.21,8.16
+Budget K (real),K=4,2,Drift,6.63,Paced drift,0.26,no,31,7.33,Paced drift,6.89,-0.44,9.32
+Budget K (real),K=8,2,Drift ~ Paced perf.,6.99,Paced perf.,0.0,no,31,7.6,Paced perf.,6.99,-0.62,10.01
+Deployment delay D (real),D=0,2,Paced drift ~ Drift,7.22,Drift,0.02,no,31,7.37,Paced drift,7.22,-0.16,10.1
+Deployment delay D (real),D=1,2,Drift,6.74,Paced drift,0.35,no,31,7.24,Paced drift,7.09,-0.15,9.5
+Deployment delay D (real),D=2,2,Drift ~ Paced perf.,6.61,Paced perf.,0.21,no,31,7.0,Paced perf.,6.82,-0.17,8.92
+Deployment delay D (real),D=4,2,Drift ~ Paced drift,6.02,Paced drift,0.04,no,31,6.69,Paced drift,6.06,-0.63,8.13
+Budget K (synthetic),K=2,2,Paced perf. ~ RCCDA-style,2.0,RCCDA-style,0.03,no,50,2.82,Paced perf.,2.0,-0.82,2.68
+Budget K (synthetic),K=4,2,Drift ~ Perf.,2.01,Perf.,0.21,no,50,2.38,Paced drift,2.22,-0.16,3.04
+Budget K (synthetic),K=8,2,Drift ~ Perf.,1.99,Perf.,0.02,no,50,3.01,Paced perf.,2.03,-0.98,3.21
+Deployment delay D (synthetic),D=0,2,Paced perf. ~ Perf.,1.29,Perf.,0.08,no,50,2.73,Paced perf.,1.29,-1.44,3.5
+Deployment delay D (synthetic),D=1,2,Drift ~ Paced perf.,1.87,Paced perf.,0.05,no,50,2.74,Paced perf.,1.92,-0.82,3.06
+Deployment delay D (synthetic),D=2,2,Drift,1.71,Paced drift,0.35,yes,50,2.66,Paced drift,2.06,-0.6,2.79
+Deployment delay D (synthetic),D=4,2,Drift ~ ADWIN,2.27,ADWIN,0.08,no,50,2.82,Paced drift,2.55,-0.27,2.56
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",low (0.6-5.6 pp),2,Never retrain ~ Drift,2.53,Drift,0.02,no,11,3.96,Paced drift,3.63,-0.32,2.53
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",medium (5.8-12.6 pp),2,Drift ~ Never retrain,7.61,Never retrain,0.1,no,10,9.92,Paced perf.,7.8,-2.12,7.71
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",high (12.8-35.5 pp),2,Periodic,7.66,Paced drift,1.1,no,10,7.66,Paced drift,8.76,1.1,17.9
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",low (0.0-1.6 pp),2,Never retrain ~ ADWIN,0.73,ADWIN,0.1,no,17,2.08,Paced drift,1.04,-1.03,0.73
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",medium (1.6-4.1 pp),2,ADWIN,1.44,Never retrain,0.27,no,16,3.56,Paced drift,2.8,-0.76,1.72
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",high (4.3-10.4 pp),2,Paced perf. ~ Perf.,1.82,Perf.,0.09,yes,17,2.63,Paced perf.,1.82,-0.81,6.41
+Drift dynamics (synthetic),stationary,4,RCCDA-style ~ Paced drift,0.35,Paced drift,0.02,no,5,0.37,Paced drift,0.37,-0.0,0.49
+Drift dynamics (synthetic),virtual,4,Never retrain ~ ADWIN,0.36,ADWIN,0.0,no,5,0.37,Paced perf.,0.37,-0.0,0.36
+Drift dynamics (synthetic),single,4,Paced perf. ~ Perf.,0.51,Perf.,0.0,no,5,1.95,Paced perf.,0.51,-1.44,8.1
+Drift dynamics (synthetic),abrupt,4,ADWIN,1.91,Never retrain,0.85,yes,5,3.85,Paced drift,3.58,-0.27,2.76
+Drift dynamics (synthetic),concept,4,ADWIN,1.74,Never retrain,0.84,yes,5,3.86,Paced perf.,3.5,-0.35,2.58
+Drift dynamics (synthetic),frequent,4,ADWIN,1.8,Never retrain,0.51,yes,5,4.68,Paced drift,2.88,-1.8,2.31
+Drift dynamics (synthetic),gradual,4,Never retrain,1.22,ADWIN,0.44,no,5,2.61,Paced drift,1.73,-0.88,1.22
+Drift dynamics (synthetic),incremental,4,RCCDA-style ~ Periodic,1.04,Periodic,0.11,no,5,1.16,Paced perf.,1.4,0.24,6.96
+Drift dynamics (synthetic),seasonal,4,Drift ~ Never retrain,1.07,Never retrain,0.07,no,5,4.07,Paced drift,1.79,-2.28,1.15
+Drift dynamics (synthetic),recurring,4,ADWIN ~ Never retrain,0.77,Never retrain,0.1,yes,5,4.97,Paced drift,3.39,-1.58,0.87
+Real stream,electricity,4,ADWIN,5.37,RCCDA-style,0.62,no,5,6.04,Paced perf.,6.26,0.22,15.21
+Real stream,covertype,4,Periodic,7.08,Drift,0.71,no,9,7.08,Paced drift,7.84,0.76,11.15
+Real stream,airlines,4,ADWIN,3.07,RCCDA-style,0.64,yes,8,3.83,Paced perf.,4.33,0.49,4.24
+Real stream,weather,4,Never retrain ~ ADWIN,1.76,ADWIN,0.02,no,3,2.67,Paced drift,2.96,0.29,1.76
+Real stream,rialto,4,Never retrain,8.46,Paced perf.,2.27,yes,6,14.22,Paced perf.,10.74,-3.49,8.46
+Concept vs. no concept drift,"no concept drift (stationary, virtual)",4,Periodic ~ RCCDA-style,0.37,RCCDA-style,0.0,no,10,0.37,Paced drift,0.38,0.0,0.42
+Concept vs. no concept drift,concept drift (8 other synthetic types),4,Drift,2.54,ADWIN,0.37,no,40,3.39,Paced drift,2.94,-0.45,3.24
+Overall,real (31 segments),4,ADWIN,6.77,Periodic,0.26,no,31,7.03,Paced drift,7.33,0.3,8.59
+Overall,synthetic (50 streams),4,Drift,2.12,ADWIN,0.29,no,50,2.79,Paced drift,2.43,-0.36,2.68
+Budget K (real),K=2,4,Periodic,5.89,Drift,0.9,no,31,5.89,Paced perf.,7.25,1.35,7.81
+Budget K (real),K=4,4,ADWIN,6.58,Paced drift,0.34,no,31,7.39,Paced drift,6.91,-0.47,8.75
+Budget K (real),K=8,4,ADWIN,6.5,Drift,0.58,no,31,7.81,Paced perf.,7.33,-0.48,9.21
+Deployment delay D (real),D=0,4,Drift ~ Periodic,6.93,Periodic,0.24,no,31,7.18,Paced drift,7.5,0.32,9.17
+Deployment delay D (real),D=1,4,Paced perf. ~ Drift,6.98,Drift,0.03,no,31,7.12,Paced perf.,6.98,-0.14,8.78
+Deployment delay D (real),D=2,4,ADWIN ~ Drift,6.61,Drift,0.05,no,31,7.13,Paced perf.,6.73,-0.4,8.41
+Deployment delay D (real),D=4,4,ADWIN,6.03,Periodic,0.66,no,31,6.7,Paced perf.,7.4,0.7,8.01
+Budget K (synthetic),K=2,4,RCCDA-style ~ Drift,2.03,Drift,0.05,no,50,2.74,Paced perf.,2.1,-0.64,2.42
+Budget K (synthetic),K=4,4,Drift ~ Paced drift,2.13,Paced drift,0.2,no,50,2.42,Paced drift,2.32,-0.09,2.74
+Budget K (synthetic),K=8,4,Drift,2.15,ADWIN,0.51,no,50,3.21,Paced drift,2.7,-0.51,2.89
+Deployment delay D (synthetic),D=0,4,RCCDA-style ~ Paced perf.,1.81,Paced perf.,0.16,no,50,2.72,Paced perf.,1.97,-0.74,2.85
+Deployment delay D (synthetic),D=1,4,Drift,1.93,Paced drift,0.29,yes,50,2.82,Paced drift,2.22,-0.6,2.7
+Deployment delay D (synthetic),D=2,4,Drift ~ ADWIN,2.18,ADWIN,0.17,no,50,2.75,Paced perf.,2.55,-0.2,2.6
+Deployment delay D (synthetic),D=4,4,Drift,2.17,ADWIN,0.33,no,50,2.87,Paced drift,2.64,-0.23,2.57
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",low (0.6-5.6 pp),4,Never retrain,2.45,Drift,0.53,no,11,4.56,Paced drift,4.24,-0.32,2.45
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",medium (5.8-12.6 pp),4,Paced perf. ~ Perf.,7.16,Perf.,0.09,no,10,9.34,Paced perf.,7.16,-2.18,7.45
+"Cost of staleness (real, tertiles of never-retrain regret at L=0)",high (12.8-35.5 pp),4,Periodic,7.44,Paced drift,1.48,no,10,7.44,Paced drift,8.92,1.48,16.49
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",low (0.0-1.6 pp),4,Never retrain ~ Drift,0.85,Drift,0.06,no,17,1.96,Paced drift,1.08,-0.88,0.85
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",medium (1.6-4.1 pp),4,ADWIN ~ Never retrain,1.41,Never retrain,0.02,no,16,3.87,Paced drift,2.85,-1.02,1.44
+"Cost of staleness (synthetic, tertiles of never-retrain regret at L=0)",high (4.3-10.4 pp),4,RCCDA-style ~ Paced perf.,1.8,Paced perf.,0.08,no,17,2.6,Paced perf.,1.88,-0.72,5.68
+Data window (real),"W=3, boosting (paper)",0,Paced drift,5.62,Periodic,0.32,no,15,5.93,Paced drift,5.62,-0.32,12.74
+Data window (synthetic),"W=3, boosting (paper)",0,ADWIN ~ Perf.,2.03,Perf.,0.08,no,30,2.42,Paced perf.,2.13,-0.29,2.59
+Data window (real),W=5,0,Periodic ~ RCCDA-style,4.89,RCCDA-style,0.15,no,15,4.89,Paced perf.,5.27,0.38,11.22
+Data window (synthetic),W=5,0,Perf. ~ Paced perf.,1.94,Paced perf.,0.04,no,30,2.45,Paced perf.,1.97,-0.48,2.14
+Data window (real),W=10,0,Periodic,3.78,Paced perf.,0.34,no,15,3.78,Paced perf.,4.13,0.34,9.5
+Data window (synthetic),W=10,0,Perf. ~ Paced perf.,1.41,Paced perf.,0.03,no,30,2.89,Paced perf.,1.44,-1.44,1.59
+Learner (real),logistic regression,0,Periodic ~ Paced drift,5.66,Paced drift,0.25,no,15,5.66,Paced drift,5.91,0.25,11.15
+Learner (synthetic),logistic regression,0,ADWIN ~ Perf.,2.05,Perf.,0.0,no,30,2.49,Paced perf.,2.08,-0.41,2.71

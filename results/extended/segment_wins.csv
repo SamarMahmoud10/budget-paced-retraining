@@ -1,0 +1,7 @@
+label_delay,group,adwin,drift,paced-drift,paced-perf,perf,periodic,rccda
+0,real,4,7,5,3,1,9,2
+0,synthetic,13,6,10,2,6,3,10
+2,real,8,6,4,3,1,8,1
+2,synthetic,23,5,4,1,6,5,6
+4,real,11,6,3,2,1,8,0
+4,synthetic,24,6,4,1,6,4,5
